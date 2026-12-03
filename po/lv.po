@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: ibus-anthy 1.5.16\n"
 "Report-Msgid-Bugs-To: https://github.com/ibus/ibus-anthy/issues\n"
 "POT-Creation-Date: 2025-02-17 17:13+0900\n"
-"PO-Revision-Date: 2026-11-20 17:18+0000\n"
+"PO-Revision-Date: 2026-12-03 16:34+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/ibus/"
 "ibus-anthy/lv/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: data/ibus-anthy.appdata.xml.in:8
 msgid "Japanese input method"
@@ -61,9 +61,9 @@ msgid ""
 "Please fix the file or remove it by manual and restart IBus."
 msgstr ""
 "Neizdevās iespējot Anthy.\n"
-"Faila %s/last-record2_default.utf8 Jūsu mājas mapē saturs nebeidzas ar '\\"
-"n', t.i., faila teksta formāts nav pareizs.\n"
-"Lūdzu, izlabojiet failu vai izdzēsiet to manuāli un pārstartējiet IBus."
+"Datnes %s/last-record2_default.utf8 Jūsu mājas mapē saturs nebeidzas ar '\\"
+"n', t.i., datnes teksta formāts nav pareizs.\n"
+"Lūdzu, izlabojiet datni vai izdzēsiet to manuāli un pārstartējiet IBus."
 
 #: engine/python2/engine.py:267 engine/python3/engine.py:268
 #: setup/python2/main.py:420 setup/python3/main.py:424
@@ -265,7 +265,7 @@ msgstr "Komanda"
 
 #: setup/python2/main.py:202 setup/python3/main.py:204
 msgid "Shortcut"
-msgstr "Īsinājumtaustiņš"
+msgstr "Saīsne"
 
 #: setup/python2/main.py:247 setup/python3/main.py:249
 msgid "Description"
@@ -399,15 +399,15 @@ msgstr "FMV KB611-F taustiņu paplašinājums"
 
 #: setup/python2/main.py:753 setup/python3/main.py:757
 msgid "Your choosed file has already been added: "
-msgstr "Izvēlētais fails jau ir pievienots: "
+msgstr "Izvēlētā datne jau ir pievienota: "
 
 #: setup/python2/main.py:757 setup/python3/main.py:761
 msgid "The file you have chosen does not exist: "
-msgstr "Izvēlētais fails neeksistē: "
+msgstr "Izvēlētā datne neeksistē: "
 
 #: setup/python2/main.py:761 setup/python3/main.py:765
 msgid "Your choosed file is a directory: "
-msgstr "Izvēlētais fails ir mape: "
+msgstr "Izvēlētā datne ir mape: "
 
 #: setup/python2/main.py:765 setup/python3/main.py:769
 msgid "You cannot add dictionaries in the anthy private directory: "
@@ -415,11 +415,11 @@ msgstr "Anthy privātajā mapē vārdnīcas pievienot nevar: "
 
 #: setup/python2/main.py:774 setup/python3/main.py:778
 msgid "Your file path is not good: "
-msgstr "Faila ceļš nav derīgs: "
+msgstr "Datnes ceļš nav derīgs: "
 
 #: setup/python2/main.py:935 setup/python3/main.py:937
 msgid "The engine xml file does not exist: "
-msgstr "Dzinēja XML fails neeksistē: "
+msgstr "Dzinēja XML datne neeksistē: "
 
 #: setup/python2/main.py:1051 setup/python3/main.py:1044
 msgid ""
@@ -454,11 +454,11 @@ msgstr ""
 #: setup/python2/main.py:1374 setup/python2/main.py:1465
 #: setup/python3/main.py:1367 setup/python3/main.py:1458
 msgid "Your file does not exist: "
-msgstr "Fails neeksistē: "
+msgstr "Datne neeksistē: "
 
 #: setup/python2/main.py:1385 setup/python3/main.py:1378
 msgid "Open Dictionary File"
-msgstr "Atvērt vārdnīcas failu"
+msgstr "Atvērt vārdnīcas datni"
 
 #: setup/python2/main.py:1388 setup/python2/main.py:1394
 #: setup/python2/setup.ui:2166 setup/python3/main.py:1381
@@ -472,7 +472,7 @@ msgstr "_Atvērt"
 
 #: setup/python2/main.py:1392 setup/python3/main.py:1385
 msgid "Edit Dictionary File"
-msgstr "Rediģēt vārdnīcas failu"
+msgstr "Rediģēt vārdnīcas datni"
 
 #: setup/python2/main.py:1395 setup/python2/main.py:1485
 #: setup/python2/setup.ui:2181 setup/python3/main.py:1388
@@ -482,7 +482,7 @@ msgstr "_Labi"
 
 #: setup/python2/main.py:1407 setup/python3/main.py:1400
 msgid "Your choosed file is not correct."
-msgstr "Izvēlētais fails nav pareizs."
+msgstr "Izvēlētā datne nav pareiza."
 
 #: setup/python2/main.py:1437 setup/python3/main.py:1430
 msgid "You cannot delete the system dictionary."
@@ -490,11 +490,11 @@ msgstr "Sistēmas vārdnīcu dzēst nevar."
 
 #: setup/python2/main.py:1461 setup/python3/main.py:1454
 msgid "Your file is not good."
-msgstr "Fails nav derīgs."
+msgstr "Datne nav derīga."
 
 #: setup/python2/main.py:1483 setup/python3/main.py:1476
 msgid "View Dictionary File"
-msgstr "Skatīt vārdnīcas failu"
+msgstr "Skatīt vārdnīcas datni"
 
 #: setup/python2/main.py:1644 setup/python3/main.py:1637
 msgid "Please press a key (or a key combination)"
@@ -660,7 +660,7 @@ msgstr "Pārveidošana"
 
 #: setup/python2/setup.ui:764 setup/python3/setup.ui:764
 msgid "_Shortcut Type:"
-msgstr "Īsinājumtaustiņu _tips:"
+msgstr "Saīsni _tips:"
 
 #: setup/python2/setup.ui:831 setup/python3/setup.ui:831
 msgid "De_fault"
@@ -829,7 +829,7 @@ msgstr "_Aizvērt"
 
 #: setup/python2/setup.ui:1938 setup/python3/setup.ui:1938
 msgid "Edit Shortcut"
-msgstr "Rediģēt īsinājumtaustiņu"
+msgstr "Rediģēt saīsni"
 
 #: setup/python2/setup.ui:1980 setup/python3/setup.ui:1980
 msgid "Key Code:"
